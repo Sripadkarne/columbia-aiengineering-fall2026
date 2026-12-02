@@ -1,0 +1,6 @@
+pydantic>=2
+streamlit>=1.50
+pandas
+google-genai
+pillow
+pytest

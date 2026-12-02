@@ -1,0 +1,91 @@
+"""Per Plate: one-page Streamlit app.
+
+    streamlit run app.py
+"""
+import mimetypes
+
+import pandas as pd
+import streamlit as st
+
+from costing import load_ingredients, run
+from extract import MODEL, extract_invoice, has_api_key, load_sample_lines
+from match import load_confirmations, save_confirmation
+
+st.set_page_config(page_title="Per Plate", layout="wide")
+st.title("Per Plate")
+st.caption("Food cost and food margin per dish. No labor or overhead, so never profit.")
+
+if "lines" not in st.session_state:
+    st.session_state.lines = load_sample_lines()
+    st.session_state.source = "sample invoices"
+
+with st.sidebar:
+    st.header("Invoices")
+    upload = st.file_uploader("Add an invoice photo", type=["png", "jpg", "jpeg", "pdf"])
+    if upload and st.button("Read invoice"):
+        if not has_api_key():
+            st.error("GEMINI_API_KEY is not set, so invoices cannot be read. Showing sample data.")
+        else:
+            try:
+                mime = mimetypes.guess_type(upload.name)[0] or "image/png"
+                new = extract_invoice(upload.getvalue(), mime)
+                st.session_state.lines = st.session_state.lines + new
+                st.success(f"Read {len(new)} lines with {MODEL}.")
+            except Exception as e:  # show the failure instead of hiding it
+                st.error(f"Could not read this invoice: {e}")
+    if st.button("Reset to sample invoices"):
+        st.session_state.lines = load_sample_lines()
+    st.write(f"{len(st.session_state.lines)} invoice lines loaded.")
+    st.write("Model key: " + ("found" if has_api_key() else "not set (sample data only)"))
+
+lines = st.session_state.lines
+matches, costs, dishes, queue = run(lines)
+ingredients = load_ingredients()
+
+tab_dishes, tab_confirm, tab_lines = st.tabs(
+    [f"Dishes ({len(dishes)})", f"To confirm ({len(queue)})", f"Invoice lines ({len(lines)})"])
+
+with tab_dishes:
+    neg = [d for d in dishes if d.negative_margin]
+    low = [d for d in dishes if d.below_target and not d.negative_margin]
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Negative food margin", len(neg))
+    c2.metric("Below target food margin", len(low))
+    c3.metric("Provisional (unconfirmed prices)", sum(bool(d.unconfirmed_ingredients) for d in dishes))
+
+    def flag(d):
+        if d.negative_margin:
+            return "Negative food margin"
+        return "Below target" if d.below_target else ""
+
+    st.dataframe(pd.DataFrame([{
+        "Dish": d.name,
+        "Menu price": d.menu_price,
+        "Food cost": d.food_cost,
+        "Food margin": d.food_margin,
+        "Food cost %": round(d.food_cost_pct * 100, 1),
+        "Flag": flag(d),
+        "Provisional": "yes" if d.unconfirmed_ingredients else "",
+        "Missing prices": ", ".join(d.missing_ingredients),
+    } for d in sorted(dishes, key=lambda d: d.food_margin)]), hide_index=True, width="stretch")
+
+with tab_confirm:
+    st.write("Confirm the matches that move the most food dollars first.")
+    if not queue:
+        st.success("Nothing left to confirm.")
+    options = ["(not a recipe ingredient)"] + [i.ingredient_id for i in ingredients]
+    for q in queue[:10]:
+        a, b, c = st.columns([5, 3, 1])
+        a.write(f"**{q['description']}**  `{q['pack_raw']}`  ·  ${q['dollar_impact']:,.2f} a week")
+        default = options.index(q["suggested"]) if q["suggested"] in options else 0
+        choice = b.selectbox("Ingredient", options, index=default, key=f"sel-{q['item_key']}",
+                             label_visibility="collapsed")
+        if c.button("Confirm", key=f"btn-{q['item_key']}"):
+            save_confirmation(q["item_key"], None if choice == options[0] else choice)
+            st.rerun()
+    done = load_confirmations()
+    if done:
+        st.caption(f"{len(done)} confirmed so far. Delete data/confirmations.json to start over.")
+
+with tab_lines:
+    st.dataframe(pd.DataFrame([l.model_dump() for l in lines]), hide_index=True, width="stretch")

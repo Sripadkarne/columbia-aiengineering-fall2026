@@ -1,0 +1,37 @@
+{
+  "note": "Hand-written answer key for the synthetic sample invoices. item_matches maps item_code to the correct ingredient (null = not a recipe ingredient). unit_costs are as-purchased cost per base unit from the latest invoice, computed by hand.",
+  "item_matches": {
+    "4411207": "chicken_thigh",
+    "5120933": "crushed_tomato",
+    "5120934": "crushed_tomato",
+    "4400158": "chicken_whole",
+    "2204417": "ribeye",
+    "7310021": "olive_oil",
+    "6100342": "mozzarella",
+    "8800719": "spaghetti",
+    "3300456": "egg",
+    "5501120": "onion",
+    "5507734": "garlic",
+    "6200051": "butter",
+    "6400210": "heavy_cream",
+    "9100233": "romaine",
+    "6100877": "parmesan",
+    "9900412": null
+  },
+  "unit_costs": {
+    "chicken_thigh": 0.005374,
+    "crushed_tomato": 0.002363,
+    "chicken_whole": 0.004167,
+    "ribeye": 0.030755,
+    "olive_oil": 0.006252,
+    "mozzarella": 0.006746,
+    "spaghetti": 0.002734,
+    "egg": 0.229167,
+    "onion": 0.000948,
+    "garlic": 0.006393,
+    "butter": 0.007275,
+    "heavy_cream": 0.004394,
+    "romaine": 0.933333,
+    "parmesan": 0.014881
+  }
+}
