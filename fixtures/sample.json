@@ -1,0 +1,123 @@
+{
+  "invoice_lines": [
+    {
+      "invoice_id": "INV-1001",
+      "vendor": "Sample Foodservice",
+      "invoice_date": "2026-11-20",
+      "line_no": 1,
+      "item_code": "4411207",
+      "raw_description": "CHICKEN THIGH BNLS SKLS",
+      "pack_raw": "4/10#",
+      "qty": 2,
+      "price_uom": "CS",
+      "unit_price": 92.00,
+      "catch_weight_lb": null,
+      "extended_price": 184.00,
+      "is_credit": false
+    },
+    {
+      "invoice_id": "INV-1001",
+      "vendor": "Sample Foodservice",
+      "invoice_date": "2026-11-20",
+      "line_no": 2,
+      "item_code": "5120933",
+      "raw_description": "TOMATO CRUSHED",
+      "pack_raw": "CS 6/#10",
+      "qty": 1,
+      "price_uom": "CS",
+      "unit_price": 38.50,
+      "catch_weight_lb": null,
+      "extended_price": 38.50,
+      "is_credit": false
+    },
+    {
+      "invoice_id": "INV-1001",
+      "vendor": "Sample Foodservice",
+      "invoice_date": "2026-11-20",
+      "line_no": 3,
+      "item_code": "4400158",
+      "raw_description": "CHICKEN WHOLE WOG FRESH",
+      "pack_raw": "12/3.5#AVG",
+      "qty": 1,
+      "price_uom": "LB",
+      "unit_price": 1.89,
+      "catch_weight_lb": 42.6,
+      "extended_price": 80.51,
+      "is_credit": false
+    },
+    {
+      "invoice_id": "INV-1002",
+      "vendor": "Sample Foodservice",
+      "invoice_date": "2026-11-22",
+      "line_no": 1,
+      "item_code": "4411207",
+      "raw_description": "CHICKEN THIGH BNLS SKLS - RETURN DAMAGED",
+      "pack_raw": "4/10#",
+      "qty": -1,
+      "price_uom": "CS",
+      "unit_price": 92.00,
+      "catch_weight_lb": null,
+      "extended_price": -92.00,
+      "is_credit": true
+    }
+  ],
+  "ingredient_costs": [
+    {
+      "ingredient_id": "chicken_thigh",
+      "name": "Chicken thigh, boneless skinless",
+      "base_unit": "g",
+      "cost_per_base_unit": 0.005071,
+      "yield_pct": 1.0,
+      "as_of": "2026-11-20",
+      "source_invoice_id": "INV-1001",
+      "source_line_no": 1,
+      "match_confidence": 0.97,
+      "confirmed": true
+    },
+    {
+      "ingredient_id": "crushed_tomato",
+      "name": "Crushed tomatoes",
+      "base_unit": "g",
+      "cost_per_base_unit": 0.002219,
+      "yield_pct": 1.0,
+      "as_of": "2026-11-20",
+      "source_invoice_id": "INV-1001",
+      "source_line_no": 2,
+      "match_confidence": 0.91,
+      "confirmed": false
+    },
+    {
+      "ingredient_id": "chicken_whole",
+      "name": "Whole chicken",
+      "base_unit": "g",
+      "cost_per_base_unit": 0.004167,
+      "yield_pct": 0.65,
+      "as_of": "2026-11-20",
+      "source_invoice_id": "INV-1001",
+      "source_line_no": 3,
+      "match_confidence": 0.88,
+      "confirmed": false
+    }
+  ],
+  "recipes": [
+    {
+      "dish_id": "chicken_parm",
+      "name": "Chicken Parmesan",
+      "menu_price": 24.00,
+      "target_food_cost_pct": 0.30,
+      "ingredients": [
+        { "ingredient_id": "chicken_thigh", "quantity": 200, "unit": "g" },
+        { "ingredient_id": "crushed_tomato", "quantity": 120, "unit": "g" }
+      ]
+    },
+    {
+      "dish_id": "roast_chicken",
+      "name": "Half Roast Chicken",
+      "menu_price": 9.00,
+      "target_food_cost_pct": 0.30,
+      "ingredients": [
+        { "ingredient_id": "chicken_whole", "quantity": 500, "unit": "g" }
+      ]
+    }
+  ]
+}
