@@ -1,0 +1,47 @@
+[
+  {
+    "invoice_id": "INV-1002",
+    "vendor": "Sample Foodservice",
+    "invoice_date": "2026-11-22",
+    "line_no": 1,
+    "item_code": "4411207",
+    "raw_description": "CHICKEN THIGH BNLS SKLS - RETURN DAMAGED",
+    "pack_raw": "4/10#",
+    "qty": -1,
+    "price_uom": "CS",
+    "unit_price": 92.0,
+    "catch_weight_lb": null,
+    "extended_price": -92.0,
+    "is_credit": true
+  },
+  {
+    "invoice_id": "INV-1002",
+    "vendor": "Sample Foodservice",
+    "invoice_date": "2026-11-22",
+    "line_no": 2,
+    "item_code": "4411207",
+    "raw_description": "CHICKEN THIGH BNLS SKLS",
+    "pack_raw": "4/10#",
+    "qty": 1,
+    "price_uom": "CS",
+    "unit_price": 97.5,
+    "catch_weight_lb": null,
+    "extended_price": 97.5,
+    "is_credit": false
+  },
+  {
+    "invoice_id": "INV-1002",
+    "vendor": "Sample Foodservice",
+    "invoice_date": "2026-11-22",
+    "line_no": 3,
+    "item_code": "5120934",
+    "raw_description": "TOM CRSHD HVY PUREE (SUB FOR 5120933)",
+    "pack_raw": "CS 6/#10",
+    "qty": 1,
+    "price_uom": "CS",
+    "unit_price": 41.0,
+    "catch_weight_lb": null,
+    "extended_price": 41.0,
+    "is_credit": false
+  }
+]

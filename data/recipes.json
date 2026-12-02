@@ -1,0 +1,198 @@
+[
+  {
+    "dish_id": "chicken_parm",
+    "name": "Chicken Parmesan",
+    "menu_price": 24,
+    "target_food_cost_pct": 0.3,
+    "ingredients": [
+      {
+        "ingredient_id": "chicken_thigh",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "crushed_tomato",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "mozzarella",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "spaghetti",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "parmesan",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 15,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "dish_id": "roast_chicken",
+    "name": "Half Roast Chicken",
+    "menu_price": 22,
+    "target_food_cost_pct": 0.3,
+    "ingredients": [
+      {
+        "ingredient_id": "chicken_whole",
+        "quantity": 450,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 10,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 20,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "dish_id": "ribeye",
+    "name": "Ribeye 12oz",
+    "menu_price": 38,
+    "target_food_cost_pct": 0.3,
+    "ingredients": [
+      {
+        "ingredient_id": "ribeye",
+        "quantity": 340,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 5,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "dish_id": "lunch_steak",
+    "name": "Lunch Steak Special",
+    "menu_price": 12,
+    "target_food_cost_pct": 0.3,
+    "ingredients": [
+      {
+        "ingredient_id": "ribeye",
+        "quantity": 340,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "dish_id": "carbonara",
+    "name": "Spaghetti Carbonara",
+    "menu_price": 19,
+    "target_food_cost_pct": 0.3,
+    "ingredients": [
+      {
+        "ingredient_id": "spaghetti",
+        "quantity": 140,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 2,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "parmesan",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 10,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "dish_id": "caesar",
+    "name": "Caesar Salad",
+    "menu_price": 9,
+    "target_food_cost_pct": 0.3,
+    "ingredients": [
+      {
+        "ingredient_id": "romaine",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "parmesan",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 1,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 3,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "dish_id": "tomato_soup",
+    "name": "Tomato Soup",
+    "menu_price": 8,
+    "target_food_cost_pct": 0.3,
+    "ingredients": [
+      {
+        "ingredient_id": "crushed_tomato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "heavy_cream",
+        "quantity": 60,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 5,
+        "unit": "g"
+      }
+    ]
+  }
+]
