@@ -9,7 +9,7 @@ import streamlit as st
 
 from costing import load_ingredients, run
 from extract import MODEL, extract_invoice, has_api_key, load_sample_lines
-from match import load_confirmations, save_confirmation
+from match import load_confirmations, model_match, save_confirmation
 
 st.set_page_config(page_title="Per Plate", layout="wide")
 st.title("Per Plate")
@@ -30,6 +30,7 @@ with st.sidebar:
                 mime = mimetypes.guess_type(upload.name)[0] or "image/png"
                 new = extract_invoice(upload.getvalue(), mime)
                 st.session_state.lines = st.session_state.lines + new
+                model_match(st.session_state.lines, load_ingredients())   # match any new items once; cached
                 st.success(f"Read {len(new)} lines with {MODEL}.")
             except Exception as e:  # show the failure instead of hiding it
                 st.error(f"Could not read this invoice: {e}")

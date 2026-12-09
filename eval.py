@@ -16,7 +16,7 @@ from pathlib import Path
 
 from costing import DATA, load_ingredients, load_recipes, load_sales, run
 from extract import extract_invoice, has_api_key, load_sample_lines
-from match import item_key
+from match import item_key, load_model_matches, match_lines
 from schemas import IngredientCost, InvoiceLine, cost_dish
 
 GOLD = json.loads((DATA / "gold.json").read_text())
@@ -93,9 +93,14 @@ def main() -> None:
     _, _, after, _ = run(lines, dict(GOLD["item_matches"]))
 
     right = sum(m["ingredient_id"] == GOLD["item_matches"].get(k) for k, m in matches.items())
+    by_model = sum(m["source"] == "model" for m in matches.values())
+    overlap = match_lines(lines, load_ingredients(), {}, model_matches={})
+    overlap_right = sum(m["ingredient_id"] == GOLD["item_matches"].get(k) for k, m in overlap.items())
     print(f"Data: {len(lines)} lines from {len({l.invoice_id for l in lines})} SYNTHETIC sample invoices, {len(gold)} dishes")
     print(f"Extraction: {extraction_accuracy()}")
-    print(f"Matching:   {right}/{len(matches)} items matched correctly before confirmations\n")
+    print(f"Matcher:    {by_model} items by model (cached), {len(matches) - by_model} by word overlap")
+    print(f"Matching:   {right}/{len(matches)} items matched correctly before confirmations"
+          f" (word overlap alone: {overlap_right}/{len(overlap)})\n")
 
     b, a = score(before, gold), score(after, gold)
     print(f"{'measure':<34}{'before':>10}{'after':>10}")

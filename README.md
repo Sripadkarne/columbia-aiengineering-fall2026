@@ -24,7 +24,9 @@ To read a new invoice photo, get a free Gemini API key at https://aistudio.googl
 
 ```bash
 export GEMINI_API_KEY=...
-python extract.py data/invoices/INV-2040.png
+python extract.py data/invoices/INV-2040.png   # read one invoice image
+python match.py                                 # match the sample items with the model; writes data/match_cache.json
+python eval.py                                  # now reports the model matcher next to word overlap
 ```
 
 The model defaults to `gemini-3.5-flash-lite`; set `PERPLATE_MODEL` to change it.
@@ -52,7 +54,7 @@ arrival order and dollar impact alone both need 42. On the real set the pack par
 | Data contracts | `schemas.py` | Invoice line, ingredient, ingredient cost, recipe, dish cost. |
 | Invoice extraction | `extract.py` | One Gemini call per invoice. **Not yet run against the live API.** Without a key the app uses the already-extracted sample lines. |
 | Pack sizes and units | `packs.py` | Plain code, with tests. Two known gaps are marked as expected failures in `tests/test_packs.py`. |
-| Matching | `match.py` | Word overlap with a small abbreviation table. No model call. |
+| Matching | `match.py` | Model matcher: one Gemini call per batch of new items, answers cached in `data/match_cache.json`. **Not yet run against the live API**, so no cache is committed and every item currently falls back to word overlap. `PERPLATE_MATCHER=overlap` forces the fallback. |
 | Costing | `costing.py` | Latest purchase sets the price; credits and returns never do; items priced by weight use the shipped weight; yield is applied per ingredient. Raises both flags. |
 | Confirmation queue | `costing.py` | Unconfirmed matches ranked by weekly dollar impact times match uncertainty. |
 | App | `app.py` | Dish table with flags, confirmation queue, invoice lines. Confirmations are saved to `data/confirmations.json`. |
@@ -60,7 +62,7 @@ arrival order and dollar impact alone both need 42. On the real set the pack par
 ## What is not built
 
 - Order-level margin and pairings from the proposal: no order-level sales data was available, so it is product vision only.
-- Model-based matching. The matcher is often confidently wrong, which limits how well the queue can be ranked.
+- Model matching is written but unmeasured: the results in `results/` use word overlap, which is often confidently wrong and limits how well the queue can be ranked.
 - Recipes, menu prices and sales for the real kitchen: the real set tests reading and pack parsing, not dish margins.
 - Catch-weight items and yield loss barely appear in the real set; they are tested on the synthetic one.
 - Recipes and sales are files (`data/recipes.json`, `data/sales.csv`), not edited or uploaded in the app.

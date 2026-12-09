@@ -1,6 +1,7 @@
 Data: 429 lines from 40 SYNTHETIC sample invoices, 30 dishes
 Extraction: skipped (set GEMINI_API_KEY to run)
-Matching:   42/51 items matched correctly before confirmations
+Matcher:    0 items by model (cached), 51 by word overlap
+Matching:   42/51 items matched correctly before confirmations (word overlap alone: 42/51)
 
 measure                               before     after
 Dish food cost within $0.25              40%      100%
