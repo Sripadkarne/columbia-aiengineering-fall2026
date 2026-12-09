@@ -1,7 +1,7 @@
 """Match invoice items to recipe ingredients.
 
 First version: token overlap with a small abbreviation table. No model call yet;
-swapping `score` for a model call is the next step (see STATUS.md).
+swapping `score` for a model call is the next step (see README.md).
 """
 from __future__ import annotations
 
