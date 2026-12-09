@@ -23,7 +23,7 @@ UNITS = {
     "OZ": ("oz", 1.0),
     "FL OZ": ("ml", ML_PER_FLOZ), "FLOZ": ("ml", ML_PER_FLOZ),
     "GAL": ("ml", 3785.41), "QT": ("ml", 946.353), "PT": ("ml", 473.176),
-    "L": ("ml", 1000.0), "LT": ("ml", 1000.0), "ML": ("ml", 1.0),
+    "L": ("ml", 1000.0), "LT": ("ml", 1000.0), "LTR": ("ml", 1000.0), "ML": ("ml", 1.0),
     "DZ": ("each", 12.0), "DOZ": ("each", 12.0), "CT": ("each", 1.0), "EA": ("each", 1.0),
 }
 # Net weight of a can depends on the product, so these are estimates.

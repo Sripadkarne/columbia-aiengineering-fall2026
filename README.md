@@ -64,3 +64,10 @@ fixtures/      small example of each data shape
 tests/         parser tests
 scripts/       renders the sample invoices as images
 ```
+
+## Real held-out set
+
+`python eval_real.py` checks the real answer key (27 Sysco invoices from one kitchen, see `data/real/README.md`)
+and how many real pack strings `packs.py` parses. `python eval_real.py --extract` also runs the model on every
+real invoice (needs `GEMINI_API_KEY`), caches the outputs in `data/real/brookshire/extracted/`, and scores them
+line by line against the key.
