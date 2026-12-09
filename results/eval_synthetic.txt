@@ -1,0 +1,25 @@
+Data: 429 lines from 40 SYNTHETIC sample invoices, 30 dishes
+Extraction: skipped (set GEMINI_API_KEY to run)
+Matching:   42/51 items matched correctly before confirmations
+
+measure                               before     after
+Dish food cost within $0.25              40%      100%
+Dish food cost off by over $1.00         13%        0%
+Flag precision                          100%      100%
+Flag recall                              70%      100%
+Mean abs dish cost error ($)           0.501     0.016
+
+Weekly dollar error left after k confirmations
+  k   arrival order   dollar impact  impact x doubt
+  0         1112.22         1112.22         1112.22
+  1         1112.22         1112.22         1112.22
+  2          816.38         1112.22         1112.22
+  3          816.38         1112.22         1112.22
+  5          816.38         1112.22         1112.22
+  8          816.38         1112.22         1112.22
+ 12          816.38         1112.22          394.97
+ 20          680.78          659.77          357.84
+ 51           34.30           34.30           34.30
+arrival order: 42 confirmations to remove 80% of the error
+dollar impact: 42 confirmations to remove 80% of the error
+impact x doubt: 21 confirmations to remove 80% of the error
