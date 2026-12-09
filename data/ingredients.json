@@ -1,86 +1,260 @@
 [
-  {
-    "ingredient_id": "chicken_thigh",
-    "name": "Chicken thigh boneless skinless",
-    "base_unit": "g",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "crushed_tomato",
-    "name": "Crushed tomato",
-    "base_unit": "g",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "chicken_whole",
-    "name": "Whole chicken",
-    "base_unit": "g",
-    "yield_pct": 0.65
-  },
-  {
-    "ingredient_id": "ribeye",
-    "name": "Beef ribeye",
-    "base_unit": "g",
-    "yield_pct": 0.8
-  },
-  {
-    "ingredient_id": "olive_oil",
-    "name": "Extra virgin olive oil",
-    "base_unit": "ml",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "mozzarella",
-    "name": "Mozzarella cheese",
-    "base_unit": "g",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "spaghetti",
-    "name": "Spaghetti pasta",
-    "base_unit": "g",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "egg",
-    "name": "Egg",
-    "base_unit": "each",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "onion",
-    "name": "Yellow onion",
-    "base_unit": "g",
-    "yield_pct": 0.9
-  },
-  {
-    "ingredient_id": "garlic",
-    "name": "Garlic",
-    "base_unit": "g",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "butter",
-    "name": "Unsalted butter",
-    "base_unit": "g",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "heavy_cream",
-    "name": "Heavy cream",
-    "base_unit": "ml",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "romaine",
-    "name": "Romaine heart",
-    "base_unit": "each",
-    "yield_pct": 1.0
-  },
-  {
-    "ingredient_id": "parmesan",
-    "name": "Parmesan cheese",
-    "base_unit": "g",
-    "yield_pct": 1.0
-  }
+ {
+  "ingredient_id": "chicken_thigh",
+  "name": "Chicken thigh boneless skinless",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "chicken_breast",
+  "name": "Chicken breast boneless skinless",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "chicken_whole",
+  "name": "Whole chicken",
+  "base_unit": "g",
+  "yield_pct": 0.65
+ },
+ {
+  "ingredient_id": "ribeye",
+  "name": "Ribeye steak",
+  "base_unit": "g",
+  "yield_pct": 0.9
+ },
+ {
+  "ingredient_id": "ground_beef",
+  "name": "Ground beef",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "short_rib",
+  "name": "Beef short rib",
+  "base_unit": "g",
+  "yield_pct": 0.7
+ },
+ {
+  "ingredient_id": "pork_shoulder",
+  "name": "Pork shoulder",
+  "base_unit": "g",
+  "yield_pct": 0.75
+ },
+ {
+  "ingredient_id": "bacon",
+  "name": "Bacon",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "salmon",
+  "name": "Salmon fillet",
+  "base_unit": "g",
+  "yield_pct": 0.85
+ },
+ {
+  "ingredient_id": "shrimp",
+  "name": "Shrimp",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "egg",
+  "name": "Egg",
+  "base_unit": "each",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "butter",
+  "name": "Butter unsalted",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "heavy_cream",
+  "name": "Heavy cream",
+  "base_unit": "ml",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "milk",
+  "name": "Whole milk",
+  "base_unit": "ml",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "mozzarella",
+  "name": "Mozzarella",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "parmesan",
+  "name": "Parmesan",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "cheddar",
+  "name": "Cheddar",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "goat_cheese",
+  "name": "Goat cheese",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "onion",
+  "name": "Yellow onion",
+  "base_unit": "g",
+  "yield_pct": 0.9
+ },
+ {
+  "ingredient_id": "garlic",
+  "name": "Garlic peeled",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "romaine",
+  "name": "Romaine heart",
+  "base_unit": "each",
+  "yield_pct": 0.75
+ },
+ {
+  "ingredient_id": "tomato",
+  "name": "Tomato",
+  "base_unit": "g",
+  "yield_pct": 0.9
+ },
+ {
+  "ingredient_id": "potato",
+  "name": "Russet potato",
+  "base_unit": "g",
+  "yield_pct": 0.8
+ },
+ {
+  "ingredient_id": "lemon",
+  "name": "Lemon",
+  "base_unit": "each",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "mushroom",
+  "name": "Cremini mushroom",
+  "base_unit": "g",
+  "yield_pct": 0.95
+ },
+ {
+  "ingredient_id": "spinach",
+  "name": "Baby spinach",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "avocado",
+  "name": "Avocado",
+  "base_unit": "each",
+  "yield_pct": 0.75
+ },
+ {
+  "ingredient_id": "basil",
+  "name": "Fresh basil",
+  "base_unit": "g",
+  "yield_pct": 0.8
+ },
+ {
+  "ingredient_id": "bell_pepper",
+  "name": "Red bell pepper",
+  "base_unit": "g",
+  "yield_pct": 0.85
+ },
+ {
+  "ingredient_id": "crushed_tomato",
+  "name": "Crushed tomato",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "olive_oil",
+  "name": "Olive oil extra virgin",
+  "base_unit": "ml",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "fry_oil",
+  "name": "Fryer oil",
+  "base_unit": "ml",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "spaghetti",
+  "name": "Spaghetti",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "rigatoni",
+  "name": "Rigatoni",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "arborio",
+  "name": "Arborio rice",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "flour",
+  "name": "All purpose flour",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "burger_bun",
+  "name": "Brioche bun",
+  "base_unit": "each",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "tortilla",
+  "name": "Flour tortilla",
+  "base_unit": "each",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "black_bean",
+  "name": "Black beans",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "chicken_stock",
+  "name": "Chicken stock",
+  "base_unit": "ml",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "red_wine",
+  "name": "Red cooking wine",
+  "base_unit": "ml",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "mayo",
+  "name": "Mayonnaise",
+  "base_unit": "ml",
+  "yield_pct": 1.0
+ },
+ {
+  "ingredient_id": "fries",
+  "name": "French fries",
+  "base_unit": "g",
+  "yield_pct": 1.0
+ }
 ]

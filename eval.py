@@ -6,8 +6,8 @@ Measures (from PROPOSAL.md section 6), before and after chef corrections:
   - dish food cost within $0.25 / off by more than $1.00
   - precision and recall of the two margin flags
 Also: match accuracy, extraction line accuracy (only with GEMINI_API_KEY), and the
-confirmation curve: dish-cost error left after k confirmations, ranked by dollar
-impact versus arrival order.
+confirmation curve: dish-cost error left after k confirmations, for three orderings
+of the chef's queue.
 """
 from __future__ import annotations
 
@@ -106,12 +106,18 @@ def main() -> None:
     print(f"{'Mean abs dish cost error ($)':<34}{b['mean_abs_err']:>10.3f}{a['mean_abs_err']:>10.3f}\n")
 
     arrival = list(dict.fromkeys(item_key(l) for l in lines if not l.is_credit))
-    by_impact = [q["item_key"] for q in queue]
-    ca, ci = confirmation_curve(lines, arrival, gold, sales), confirmation_curve(lines, by_impact, gold, sales)
+    orders = {"arrival order": arrival,
+              "dollar impact": [q["item_key"] for q in sorted(queue, key=lambda q: -q["dollar_impact"])],
+              "impact x doubt": [q["item_key"] for q in queue]}
+    curves = {name: confirmation_curve(lines, order, gold, sales) for name, order in orders.items()}
+    start = curves["arrival order"][0]
     print("Weekly dollar error left after k confirmations")
-    print(f"{'k':>3}{'arrival order':>16}{'dollar impact':>16}")
-    for k in range(len(arrival) + 1):
-        print(f"{k:>3}{ca[k]:>16.2f}{ci[k]:>16.2f}")
+    print(f"{'k':>3}" + "".join(f"{name:>16}" for name in curves))
+    for k in [0, 1, 2, 3, 5, 8, 12, 20, len(arrival)]:
+        print(f"{k:>3}" + "".join(f"{c[min(k, len(c) - 1)]:>16.2f}" for c in curves.values()))
+    for name, c in curves.items():
+        need = next(k for k, v in enumerate(c) if v <= 0.2 * start)
+        print(f"{name}: {need} confirmations to remove 80% of the error")
 
 
 if __name__ == "__main__":

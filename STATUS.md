@@ -9,7 +9,7 @@
 - Streamlit app with the dish table, the confirmation queue and the invoice lines.
 - Eval script reporting the measures from the proposal, before and after corrections, plus the confirmation curve.
 
-Current eval on the two synthetic sample invoices (18 lines, 7 dishes):
+Current eval (see `python eval.py`; the numbers below predate the 40-invoice synthetic restaurant and the real set):
 
 | Measure | Before corrections | After corrections |
 | --- | --- | --- |

@@ -67,11 +67,13 @@ def cost_menu(recipes: list[Recipe], costs: dict[str, IngredientCost]) -> list[D
 def confirmation_queue(lines: list[InvoiceLine], matches: dict[str, dict],
                        recipes: list[Recipe], costs: dict[str, IngredientCost],
                        sales: dict[str, float]) -> list[dict]:
-    """Unconfirmed items, highest weekly dollar impact first.
+    """Unconfirmed items, highest expected weekly dollar error first.
 
     Impact = weekly food dollars that flow through the ingredient this item is
     matched to (recipe quantity x cost / yield x units sold). Items with no match
     fall back to what was spent on them on the invoice.
+    Priority = impact x how unsure the match is. Impact alone sends the chef to
+    big-ticket items that are already right.
     """
     weekly: dict[str, float] = {}
     for r in recipes:
@@ -103,7 +105,9 @@ def confirmation_queue(lines: list[InvoiceLine], matches: dict[str, dict],
             "confidence": m["confidence"],
             "dollar_impact": round(impact if impact else spent[key], 2),
         })
-    return sorted(queue, key=lambda q: -q["dollar_impact"])
+    for q in queue:
+        q["priority"] = round(q["dollar_impact"] * (1.05 - q["confidence"]), 2)
+    return sorted(queue, key=lambda q: -q["priority"])
 
 
 def run(lines: list[InvoiceLine], confirmations: Optional[dict] = None):

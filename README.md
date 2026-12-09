@@ -17,13 +17,13 @@ python eval.py            # evaluation against the answer key
 pytest -q                 # pack-size parser tests
 ```
 
-Everything above runs with no API key, on two sample invoices in `data/invoices/`.
+Everything above runs with no API key, on a synthetic restaurant in `data/`: 40 invoices over 10 weeks, 43 ingredients, 30 dishes. `python scripts/make_synthetic.py` regenerates it (fixed seed) and documents what is planted in it.
 
 To read a new invoice photo, get a free Gemini API key at https://aistudio.google.com/apikey and set it:
 
 ```bash
 export GEMINI_API_KEY=...
-python extract.py data/invoices/INV-1001.png
+python extract.py data/invoices/INV-2040.png
 ```
 
 The model defaults to `gemini-3.5-flash-lite`; set `PERPLATE_MODEL` to change it.
@@ -62,7 +62,7 @@ eval.py        evaluation
 data/          sample restaurant: invoices, ingredients, recipes, sales, answer key
 fixtures/      small example of each data shape
 tests/         parser tests
-scripts/       renders the sample invoices as images
+scripts/       make_synthetic.py generates the synthetic restaurant; real_invoices/ built the real answer key
 ```
 
 ## Real held-out set

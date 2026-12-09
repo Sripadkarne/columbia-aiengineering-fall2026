@@ -1,198 +1,1062 @@
 [
-  {
-    "dish_id": "chicken_parm",
-    "name": "Chicken Parmesan",
-    "menu_price": 24,
-    "target_food_cost_pct": 0.3,
-    "ingredients": [
-      {
-        "ingredient_id": "chicken_thigh",
-        "quantity": 200,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "crushed_tomato",
-        "quantity": 120,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "mozzarella",
-        "quantity": 60,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "spaghetti",
-        "quantity": 120,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "parmesan",
-        "quantity": 15,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "olive_oil",
-        "quantity": 15,
-        "unit": "ml"
-      }
-    ]
-  },
-  {
-    "dish_id": "roast_chicken",
-    "name": "Half Roast Chicken",
-    "menu_price": 22,
-    "target_food_cost_pct": 0.3,
-    "ingredients": [
-      {
-        "ingredient_id": "chicken_whole",
-        "quantity": 450,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "garlic",
-        "quantity": 10,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "butter",
-        "quantity": 20,
-        "unit": "g"
-      }
-    ]
-  },
-  {
-    "dish_id": "ribeye",
-    "name": "Ribeye 12oz",
-    "menu_price": 38,
-    "target_food_cost_pct": 0.3,
-    "ingredients": [
-      {
-        "ingredient_id": "ribeye",
-        "quantity": 340,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "butter",
-        "quantity": 30,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "garlic",
-        "quantity": 5,
-        "unit": "g"
-      }
-    ]
-  },
-  {
-    "dish_id": "lunch_steak",
-    "name": "Lunch Steak Special",
-    "menu_price": 12,
-    "target_food_cost_pct": 0.3,
-    "ingredients": [
-      {
-        "ingredient_id": "ribeye",
-        "quantity": 340,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "butter",
-        "quantity": 15,
-        "unit": "g"
-      }
-    ]
-  },
-  {
-    "dish_id": "carbonara",
-    "name": "Spaghetti Carbonara",
-    "menu_price": 19,
-    "target_food_cost_pct": 0.3,
-    "ingredients": [
-      {
-        "ingredient_id": "spaghetti",
-        "quantity": 140,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "egg",
-        "quantity": 2,
-        "unit": "each"
-      },
-      {
-        "ingredient_id": "parmesan",
-        "quantity": 40,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "butter",
-        "quantity": 10,
-        "unit": "g"
-      }
-    ]
-  },
-  {
-    "dish_id": "caesar",
-    "name": "Caesar Salad",
-    "menu_price": 9,
-    "target_food_cost_pct": 0.3,
-    "ingredients": [
-      {
-        "ingredient_id": "romaine",
-        "quantity": 1,
-        "unit": "each"
-      },
-      {
-        "ingredient_id": "parmesan",
-        "quantity": 20,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "egg",
-        "quantity": 1,
-        "unit": "each"
-      },
-      {
-        "ingredient_id": "olive_oil",
-        "quantity": 30,
-        "unit": "ml"
-      },
-      {
-        "ingredient_id": "garlic",
-        "quantity": 3,
-        "unit": "g"
-      }
-    ]
-  },
-  {
-    "dish_id": "tomato_soup",
-    "name": "Tomato Soup",
-    "menu_price": 8,
-    "target_food_cost_pct": 0.3,
-    "ingredients": [
-      {
-        "ingredient_id": "crushed_tomato",
-        "quantity": 300,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "onion",
-        "quantity": 80,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "heavy_cream",
-        "quantity": 60,
-        "unit": "ml"
-      },
-      {
-        "ingredient_id": "butter",
-        "quantity": 15,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "garlic",
-        "quantity": 5,
-        "unit": "g"
-      }
-    ]
-  }
+ {
+  "dish_id": "chicken_parmesan",
+  "name": "Chicken Parmesan",
+  "menu_price": 9.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "chicken_thigh",
+    "quantity": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "crushed_tomato",
+    "quantity": 120,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "mozzarella",
+    "quantity": 60,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "spaghetti",
+    "quantity": 120,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "parmesan",
+    "quantity": 15,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "olive_oil",
+    "quantity": 15,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "roast_half_chicken",
+  "name": "Roast Half Chicken",
+  "menu_price": 15.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "chicken_whole",
+    "quantity": 550,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "potato",
+    "quantity": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "garlic",
+    "quantity": 10,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "lemon",
+    "quantity": 0.5,
+    "unit": "each"
+   }
+  ]
+ },
+ {
+  "dish_id": "ribeye_12oz",
+  "name": "Ribeye 12oz",
+  "menu_price": 42.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "ribeye",
+    "quantity": 340,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "potato",
+    "quantity": 250,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "garlic",
+    "quantity": 5,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "steak_frites_happy_hour",
+  "name": "Steak Frites Happy Hour",
+  "menu_price": 10.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "ribeye",
+    "quantity": 225,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "fries",
+    "quantity": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 15,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "fry_oil",
+    "quantity": 30,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "cheeseburger",
+  "name": "Cheeseburger",
+  "menu_price": 11.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "ground_beef",
+    "quantity": 170,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "burger_bun",
+    "quantity": 1,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "cheddar",
+    "quantity": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "tomato",
+    "quantity": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "onion",
+    "quantity": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "fries",
+    "quantity": 170,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "fry_oil",
+    "quantity": 30,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "bacon_avocado_burger",
+  "name": "Bacon Avocado Burger",
+  "menu_price": 14.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "ground_beef",
+    "quantity": 170,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "burger_bun",
+    "quantity": 1,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "bacon",
+    "quantity": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "avocado",
+    "quantity": 0.5,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "cheddar",
+    "quantity": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "fries",
+    "quantity": 170,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "fry_oil",
+    "quantity": 30,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "braised_short_rib",
+  "name": "Braised Short Rib",
+  "menu_price": 31.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "short_rib",
+    "quantity": 250,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "red_wine",
+    "quantity": 120,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "onion",
+    "quantity": 60,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "potato",
+    "quantity": 220,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 25,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "chicken_stock",
+    "quantity": 150,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "pulled_pork_tacos",
+  "name": "Pulled Pork Tacos",
+  "menu_price": 9.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "pork_shoulder",
+    "quantity": 160,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "tortilla",
+    "quantity": 3,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "onion",
+    "quantity": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "avocado",
+    "quantity": 0.25,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "black_bean",
+    "quantity": 90,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "seared_salmon",
+  "name": "Seared Salmon",
+  "menu_price": 23.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "salmon",
+    "quantity": 180,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "spinach",
+    "quantity": 80,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "lemon",
+    "quantity": 0.5,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "arborio",
+    "quantity": 70,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "shrimp_scampi",
+  "name": "Shrimp Scampi",
+  "menu_price": 15.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "shrimp",
+    "quantity": 170,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "spaghetti",
+    "quantity": 130,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "garlic",
+    "quantity": 15,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "lemon",
+    "quantity": 0.5,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "olive_oil",
+    "quantity": 15,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "shrimp_tacos",
+  "name": "Shrimp Tacos",
+  "menu_price": 12.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "shrimp",
+    "quantity": 120,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "tortilla",
+    "quantity": 3,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "avocado",
+    "quantity": 0.25,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "mayo",
+    "quantity": 20,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "lemon",
+    "quantity": 0.25,
+    "unit": "each"
+   }
+  ]
+ },
+ {
+  "dish_id": "spaghetti_pomodoro",
+  "name": "Spaghetti Pomodoro",
+  "menu_price": 7.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "spaghetti",
+    "quantity": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "crushed_tomato",
+    "quantity": 180,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "basil",
+    "quantity": 8,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "olive_oil",
+    "quantity": 20,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "parmesan",
+    "quantity": 15,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "garlic",
+    "quantity": 8,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "rigatoni_bolognese",
+  "name": "Rigatoni Bolognese",
+  "menu_price": 8.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "rigatoni",
+    "quantity": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "ground_beef",
+    "quantity": 110,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "crushed_tomato",
+    "quantity": 140,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "onion",
+    "quantity": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "red_wine",
+    "quantity": 40,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "parmesan",
+    "quantity": 15,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "mushroom_risotto",
+  "name": "Mushroom Risotto",
+  "menu_price": 12.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "arborio",
+    "quantity": 110,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "mushroom",
+    "quantity": 120,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "chicken_stock",
+    "quantity": 350,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 25,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "parmesan",
+    "quantity": 25,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "onion",
+    "quantity": 30,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "carbonara",
+  "name": "Carbonara",
+  "menu_price": 9.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "spaghetti",
+    "quantity": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bacon",
+    "quantity": 70,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "egg",
+    "quantity": 2,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "parmesan",
+    "quantity": 30,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "caesar_salad",
+  "name": "Caesar Salad",
+  "menu_price": 8.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "romaine",
+    "quantity": 1,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "parmesan",
+    "quantity": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "egg",
+    "quantity": 0.5,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "olive_oil",
+    "quantity": 25,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "lemon",
+    "quantity": 0.25,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "garlic",
+    "quantity": 4,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "chicken_caesar",
+  "name": "Chicken Caesar",
+  "menu_price": 11.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "romaine",
+    "quantity": 1,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "chicken_breast",
+    "quantity": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "parmesan",
+    "quantity": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "egg",
+    "quantity": 0.5,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "olive_oil",
+    "quantity": 25,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "goat_cheese_salad",
+  "name": "Goat Cheese Salad",
+  "menu_price": 7.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "spinach",
+    "quantity": 90,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "goat_cheese",
+    "quantity": 50,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bell_pepper",
+    "quantity": 50,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "olive_oil",
+    "quantity": 20,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "lemon",
+    "quantity": 0.25,
+    "unit": "each"
+   }
+  ]
+ },
+ {
+  "dish_id": "omelette",
+  "name": "Omelette",
+  "menu_price": 8.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "egg",
+    "quantity": 3,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "cheddar",
+    "quantity": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 15,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "mushroom",
+    "quantity": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "spinach",
+    "quantity": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "potato",
+    "quantity": 150,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "eggs_benedict",
+  "name": "Eggs Benedict",
+  "menu_price": 8.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "egg",
+    "quantity": 3.5,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 60,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bacon",
+    "quantity": 60,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "lemon",
+    "quantity": 0.25,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "potato",
+    "quantity": 150,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "avocado_toast",
+  "name": "Avocado Toast",
+  "menu_price": 8.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "avocado",
+    "quantity": 1,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "egg",
+    "quantity": 2,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "tomato",
+    "quantity": 50,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "olive_oil",
+    "quantity": 10,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "lemon",
+    "quantity": 0.25,
+    "unit": "each"
+   }
+  ]
+ },
+ {
+  "dish_id": "fried_chicken_sandwich",
+  "name": "Fried Chicken Sandwich",
+  "menu_price": 8.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "chicken_thigh",
+    "quantity": 170,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "burger_bun",
+    "quantity": 1,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "flour",
+    "quantity": 60,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "mayo",
+    "quantity": 25,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "fry_oil",
+    "quantity": 60,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "fries",
+    "quantity": 170,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "chicken_quesadilla",
+  "name": "Chicken Quesadilla",
+  "menu_price": 8.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "chicken_breast",
+    "quantity": 120,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "tortilla",
+    "quantity": 2,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "cheddar",
+    "quantity": 70,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bell_pepper",
+    "quantity": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "onion",
+    "quantity": 25,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "black_bean",
+    "quantity": 60,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "creamy_tomato_soup",
+  "name": "Creamy Tomato Soup",
+  "menu_price": 7.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "crushed_tomato",
+    "quantity": 220,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "heavy_cream",
+    "quantity": 60,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "onion",
+    "quantity": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 15,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "basil",
+    "quantity": 4,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "chicken_stock",
+    "quantity": 120,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "mac_and_cheese",
+  "name": "Mac and Cheese",
+  "menu_price": 7.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "rigatoni",
+    "quantity": 130,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cheddar",
+    "quantity": 90,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "milk",
+    "quantity": 150,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "flour",
+    "quantity": 15,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "parmesan",
+    "quantity": 15,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "margherita_flatbread",
+  "name": "Margherita Flatbread",
+  "menu_price": 6.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "flour",
+    "quantity": 140,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "mozzarella",
+    "quantity": 110,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "crushed_tomato",
+    "quantity": 90,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "basil",
+    "quantity": 6,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "olive_oil",
+    "quantity": 15,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "chicken_piccata",
+  "name": "Chicken Piccata",
+  "menu_price": 9.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "chicken_breast",
+    "quantity": 190,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "lemon",
+    "quantity": 1,
+    "unit": "each"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "flour",
+    "quantity": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "chicken_stock",
+    "quantity": 90,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "spaghetti",
+    "quantity": 110,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "loaded_fries",
+  "name": "Loaded Fries",
+  "menu_price": 8.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "fries",
+    "quantity": 280,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cheddar",
+    "quantity": 70,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bacon",
+    "quantity": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "fry_oil",
+    "quantity": 40,
+    "unit": "ml"
+   }
+  ]
+ },
+ {
+  "dish_id": "cream_of_mushroom",
+  "name": "Cream of Mushroom",
+  "menu_price": 9.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "mushroom",
+    "quantity": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "heavy_cream",
+    "quantity": 80,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "onion",
+    "quantity": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "butter",
+    "quantity": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "chicken_stock",
+    "quantity": 200,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "flour",
+    "quantity": 10,
+    "unit": "g"
+   }
+  ]
+ },
+ {
+  "dish_id": "stuffed_peppers",
+  "name": "Stuffed Peppers",
+  "menu_price": 10.0,
+  "target_food_cost_pct": 0.3,
+  "ingredients": [
+   {
+    "ingredient_id": "bell_pepper",
+    "quantity": 250,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "ground_beef",
+    "quantity": 120,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "arborio",
+    "quantity": 50,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "crushed_tomato",
+    "quantity": 90,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "mozzarella",
+    "quantity": 40,
+    "unit": "g"
+   }
+  ]
+ }
 ]
