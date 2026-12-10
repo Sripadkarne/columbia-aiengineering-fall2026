@@ -1,0 +1,17 @@
+[
+ {
+  "invoice_id": "142856098",
+  "vendor": "SYSCO",
+  "invoice_date": "2018-04-24",
+  "line_no": 1,
+  "item_code": "0763874",
+  "raw_description": "8100 CTCOMET BOWL PLAS FINESSE 12OZ BLK",
+  "pack_raw": "CS",
+  "qty": 1.0,
+  "price_uom": "CS",
+  "unit_price": 162.25,
+  "catch_weight_lb": null,
+  "extended_price": 162.25,
+  "is_credit": false
+ }
+]

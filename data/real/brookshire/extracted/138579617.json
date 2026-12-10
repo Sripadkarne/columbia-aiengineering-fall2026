@@ -1,0 +1,17 @@
+[
+ {
+  "invoice_id": "138579617",
+  "vendor": "SYSCO",
+  "invoice_date": "2018-07-07",
+  "line_no": 1,
+  "item_code": "1000000516",
+  "raw_description": "BREWCTY APTZR CHEESE & MAC JACK B",
+  "pack_raw": "CS",
+  "qty": 2.0,
+  "price_uom": "CS",
+  "unit_price": 40.25,
+  "catch_weight_lb": null,
+  "extended_price": 80.5,
+  "is_credit": false
+ }
+]

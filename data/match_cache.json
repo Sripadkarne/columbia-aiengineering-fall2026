@@ -1,0 +1,257 @@
+{
+ "4411207": {
+  "ingredient_id": "chicken_thigh",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "4410052": {
+  "ingredient_id": "chicken_breast",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "4400158": {
+  "ingredient_id": "chicken_whole",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "2204417": {
+  "ingredient_id": "ribeye",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "2201033": {
+  "ingredient_id": "ground_beef",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "2207720": {
+  "ingredient_id": "short_rib",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "2301145": {
+  "ingredient_id": "pork_shoulder",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "2310408": {
+  "ingredient_id": "bacon",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "3100276": {
+  "ingredient_id": "salmon",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "3104410": {
+  "ingredient_id": "shrimp",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "3300456": {
+  "ingredient_id": "egg",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "6200051": {
+  "ingredient_id": "butter",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "6400210": {
+  "ingredient_id": "heavy_cream",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "6400027": {
+  "ingredient_id": "milk",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "6100342": {
+  "ingredient_id": "mozzarella",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "6100911": {
+  "ingredient_id": "parmesan",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "6100188": {
+  "ingredient_id": "cheddar",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5501120": {
+  "ingredient_id": "onion",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5507734": {
+  "ingredient_id": "garlic",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5510263": {
+  "ingredient_id": "romaine",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5520118": {
+  "ingredient_id": "tomato",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5530072": {
+  "ingredient_id": "potato",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5540115": {
+  "ingredient_id": "lemon",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5550340": {
+  "ingredient_id": "mushroom",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5560021": {
+  "ingredient_id": "spinach",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5570048": {
+  "ingredient_id": "avocado",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5580310": {
+  "ingredient_id": "basil",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5590122": {
+  "ingredient_id": "bell_pepper",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5120933": {
+  "ingredient_id": "crushed_tomato",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "7310021": {
+  "ingredient_id": "olive_oil",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "7310450": {
+  "ingredient_id": "fry_oil",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "8800719": {
+  "ingredient_id": "spaghetti",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "8800731": {
+  "ingredient_id": "rigatoni",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "8810204": {
+  "ingredient_id": "arborio",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "8820015": {
+  "ingredient_id": "flour",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "8830460": {
+  "ingredient_id": "burger_bun",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "8830912": {
+  "ingredient_id": "tortilla",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5121470": {
+  "ingredient_id": "black_bean",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5200318": {
+  "ingredient_id": "chicken_stock",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "9900140": {
+  "ingredient_id": "red_wine",
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5300207": {
+  "ingredient_id": "mayo",
+  "confidence": 0.95,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "8700233": {
+  "ingredient_id": "fries",
+  "confidence": 0.95,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "9200150": {
+  "ingredient_id": null,
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "6105520": {
+  "ingredient_id": "goat_cheese",
+  "confidence": 0.95,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "9100921": {
+  "ingredient_id": null,
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "9100530": {
+  "ingredient_id": null,
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "4411390": {
+  "ingredient_id": "chicken_thigh",
+  "confidence": 0.95,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "5120934": {
+  "ingredient_id": "crushed_tomato",
+  "confidence": 0.95,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "9100412": {
+  "ingredient_id": null,
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "6200377": {
+  "ingredient_id": "butter",
+  "confidence": 0.95,
+  "model": "gemini-3.5-flash-lite"
+ },
+ "9100963": {
+  "ingredient_id": null,
+  "confidence": 1.0,
+  "model": "gemini-3.5-flash-lite"
+ }
+}
