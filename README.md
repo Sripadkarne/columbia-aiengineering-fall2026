@@ -11,7 +11,7 @@ Python 3.10 or newer (tested on 3.13). Dependency versions are pinned in `requir
 ```bash
 pip install -r requirements.txt
 
-streamlit run app.py      # the app, on sample data
+streamlit run app.py      # the app, on sample data; demo script in demo/README.md
 python costing.py         # the same dish table in the terminal
 python eval.py            # evaluation on the synthetic restaurant
 python eval_real.py       # evaluation on the real held-out invoices
@@ -65,7 +65,7 @@ Headline numbers:
 | Matching | `match.py` | Model matcher: one Gemini call per batch of new items, answers cached in `data/match_cache.json` (committed, so no key is needed to reproduce the results). Word overlap is the fallback for items the model has not seen; `PERPLATE_MATCHER=overlap` forces it. |
 | Costing | `costing.py` | Latest purchase sets the price; credits and returns never do; items priced by weight use the shipped weight; yield is applied per ingredient. Raises both flags. |
 | Confirmation queue | `costing.py` | Unconfirmed matches ranked by weekly dollar impact times match uncertainty. The safety net for when the matcher is wrong. |
-| App | `app.py` | Dish table with flags, confirmation queue, invoice lines. Confirmations are saved to `data/confirmations.json`. |
+| App | `app.py` | Dish table with flags and week-over-week change, confirmation queue, invoice lines. A week slider shows the restaurant as of any week. Confirmations are saved to `data/confirmations.json`. |
 
 ## What is not built
 
@@ -91,5 +91,6 @@ results/       saved eval outputs
 scripts/       make_synthetic.py generates the synthetic restaurant; real_invoices/ built the real answer key
 fixtures/      small example of each data shape
 tests/         parser tests
+demo/          demo script and backup video
 deliverables/  product brief, deck and technical appendix as PDFs (added for Demo Day)
 ```
