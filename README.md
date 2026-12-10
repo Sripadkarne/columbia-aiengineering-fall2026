@@ -50,7 +50,7 @@ Headline numbers:
 - **Synthetic restaurant, matching.** The model matcher gets 51 of 51 products right; word overlap gets 42. Before any
   chef confirmation, dish food cost is within $0.25 for 100% of dishes with the model and 40% with word overlap. We
   wrote these product descriptions, so this is a best case for the model.
-- **Synthetic restaurant, extraction.** 87 of 88 lines fully correct on the 8 rendered invoices.
+- **Synthetic restaurant, extraction.** 87 and 88 of 88 lines fully correct on two runs over the 8 rendered invoices.
 - **Confirmation ranking** (measured with word overlap, where there are wrong matches to rank): ranking the queue by
   dollar impact times match uncertainty needs 21 confirmations to remove 80% of the error; arrival order and dollar
   impact alone both need 42.
