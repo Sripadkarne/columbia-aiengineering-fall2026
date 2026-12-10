@@ -94,19 +94,26 @@ def invoice_pdf(inv: dict) -> bytes:
     return buf.getvalue()
 
 
-def run_extraction(invoices: list[dict]) -> None:
+def run_extraction(invoices: list[dict], tries: int = 5) -> None:
+    """Call the model on every invoice without a cached output. A failed call is retried, never cached."""
+    import time
     from extract import extract_invoice
     CACHE.mkdir(exist_ok=True)
     for inv in invoices:
         out = CACHE / f"{inv['invoice_id']}.json"
         if out.exists():
             continue
-        try:
-            rows = [json.loads(l.model_dump_json()) for l in extract_invoice(invoice_pdf(inv), "application/pdf")]
-        except Exception as e:  # keep going; a failed invoice scores zero and is listed
-            rows = {"error": f"{type(e).__name__}: {e}"}
-        out.write_text(json.dumps(rows, indent=1))
-        print(f"  extracted {inv['invoice_id']}: {len(rows) if isinstance(rows, list) else rows['error']}")
+        for attempt in range(1, tries + 1):
+            try:
+                rows = [json.loads(l.model_dump_json()) for l in extract_invoice(invoice_pdf(inv), "application/pdf")]
+                out.write_text(json.dumps(rows, indent=1))
+                print(f"  extracted {inv['invoice_id']}: {len(rows)} lines")
+                break
+            except Exception as e:
+                print(f"  {inv['invoice_id']} attempt {attempt}/{tries} failed: {type(e).__name__}: {str(e)[:90]}")
+                time.sleep(15 * attempt)      # the free tier is often busy; wait longer each time
+        else:
+            print(f"  gave up on {inv['invoice_id']}; run the command again later to retry it")
 
 
 def score_extraction(invoices: list[dict]) -> None:
@@ -114,13 +121,10 @@ def score_extraction(invoices: list[dict]) -> None:
     if not have:
         print("Extraction: not run yet (python eval_real.py --extract, with GEMINI_API_KEY set)")
         return
-    found = full = n = extra = failed = 0
+    found = full = n = extra = 0
     field_ok, by_how, total_ok = Counter(), defaultdict(lambda: [0, 0]), 0
     for inv in have:
         got = json.loads((CACHE / f"{inv['invoice_id']}.json").read_text())
-        if isinstance(got, dict):
-            failed += 1
-            got = []
         pool = defaultdict(list)
         for g in got:
             pool[str(g.get("item_code") or "").strip().lstrip("0")].append(g)
@@ -143,7 +147,8 @@ def score_extraction(invoices: list[dict]) -> None:
         extra += sum(1 for c in pool.values() for g in c if abs(g.get("extended_price") or 0) > 0.005)
         got_total = sum((g.get("extended_price") or 0) for g in got) + inv["fuel_surcharge"]
         total_ok += abs(got_total - inv["invoice_total"]) < 0.005
-    print(f"Extraction on {len(have)}/{len(invoices)} real invoices ({failed} failed calls):")
+    print(f"Extraction on {len(have)}/{len(invoices)} real invoices"
+          + ("" if len(have) == len(invoices) else f" ({len(invoices) - len(have)} not extracted yet, not counted)") + ":")
     print(f"  lines found by item code       {found}/{n} ({found / n:.1%})")
     for f in FIELDS:
         print(f"  {f + ' correct':<31}{field_ok[f]}/{n} ({field_ok[f] / n:.1%})")
