@@ -42,27 +42,35 @@ Regenerate the results files with `python eval.py > results/eval_synthetic.txt` 
 `python eval_real.py --extract` also runs the model on every real invoice, caches the outputs in
 `data/real/brookshire/extracted/`, and scores them line by line.
 
-Headline numbers on the synthetic restaurant, before and after the chef confirms matches: dish food cost within
-$0.25 goes from 40% to 100%, flag recall from 70% to 100%, weekly dollar error from $1,112 to $34. Ranking the
-confirmation queue by dollar impact times match uncertainty needs 21 confirmations to remove 80% of the error;
-arrival order and dollar impact alone both need 42. On the real set the pack parser converts 382 of 409 lines.
+Headline numbers:
+
+- **Real invoices.** The model reads 346 of 406 lines fully correctly (85%), and on 26 of 27 invoices the lines sum
+  to the printed total. Most misses are the item code: Sysco prints two codes per line. The prompt was not tuned on
+  this set. The pack parser converts 382 of 409 lines.
+- **Synthetic restaurant, matching.** The model matcher gets 51 of 51 products right; word overlap gets 42. Before any
+  chef confirmation, dish food cost is within $0.25 for 100% of dishes with the model and 40% with word overlap. We
+  wrote these product descriptions, so this is a best case for the model.
+- **Synthetic restaurant, extraction.** 87 of 88 lines fully correct on the 8 rendered invoices.
+- **Confirmation ranking** (measured with word overlap, where there are wrong matches to rank): ranking the queue by
+  dollar impact times match uncertainty needs 21 confirmations to remove 80% of the error; arrival order and dollar
+  impact alone both need 42.
 
 ## What is built
 
 | Piece | File | State |
 | --- | --- | --- |
 | Data contracts | `schemas.py` | Invoice line, ingredient, ingredient cost, recipe, dish cost. |
-| Invoice extraction | `extract.py` | One Gemini call per invoice. **Not yet run against the live API.** Without a key the app uses the already-extracted sample lines. |
+| Invoice extraction | `extract.py` | One Gemini call per invoice. Without a key the app uses the already-extracted sample lines. |
 | Pack sizes and units | `packs.py` | Plain code, with tests. Two known gaps are marked as expected failures in `tests/test_packs.py`. |
-| Matching | `match.py` | Model matcher: one Gemini call per batch of new items, answers cached in `data/match_cache.json`. **Not yet run against the live API**, so no cache is committed and every item currently falls back to word overlap. `PERPLATE_MATCHER=overlap` forces the fallback. |
+| Matching | `match.py` | Model matcher: one Gemini call per batch of new items, answers cached in `data/match_cache.json` (committed, so no key is needed to reproduce the results). Word overlap is the fallback for items the model has not seen; `PERPLATE_MATCHER=overlap` forces it. |
 | Costing | `costing.py` | Latest purchase sets the price; credits and returns never do; items priced by weight use the shipped weight; yield is applied per ingredient. Raises both flags. |
-| Confirmation queue | `costing.py` | Unconfirmed matches ranked by weekly dollar impact times match uncertainty. |
+| Confirmation queue | `costing.py` | Unconfirmed matches ranked by weekly dollar impact times match uncertainty. The safety net for when the matcher is wrong. |
 | App | `app.py` | Dish table with flags, confirmation queue, invoice lines. Confirmations are saved to `data/confirmations.json`. |
 
 ## What is not built
 
 - Order-level margin and pairings from the proposal: no order-level sales data was available, so it is product vision only.
-- Model matching is written but unmeasured: the results in `results/` use word overlap, which is often confidently wrong and limits how well the queue can be ranked.
+- Model matching is measured only on synthetic products. Ranking the queue by the model's own confidence is untested on data where the model makes mistakes.
 - Recipes, menu prices and sales for the real kitchen: the real set tests reading and pack parsing, not dish margins.
 - Catch-weight items and yield loss barely appear in the real set; they are tested on the synthetic one.
 - Recipes and sales are files (`data/recipes.json`, `data/sales.csv`), not edited or uploaded in the app.

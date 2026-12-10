@@ -1,5 +1,5 @@
 Data: 429 lines from 40 SYNTHETIC sample invoices, 30 dishes
-Extraction: 88/88 lines fully correct
+Extraction: skipped (set GEMINI_API_KEY to run)
 
 == Model matcher (cached answers): 51/51 items matched correctly before confirmations ==
 measure                               before     after
