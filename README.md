@@ -44,7 +44,7 @@ Regenerate the results files with `python eval.py > results/eval_synthetic.txt` 
 
 Headline numbers:
 
-- **Real invoices.** The model reads 346 of 406 lines fully correctly (85%), and on 26 of 27 invoices the lines sum
+- **Real invoices.** The model reads 353 of 406 lines fully correctly (87%), and on all 27 invoices the lines sum
   to the printed total. Most misses are the item code: Sysco prints two codes per line. The prompt was not tuned on
   this set. The pack parser converts 382 of 409 lines.
 - **Synthetic restaurant, matching.** The model matcher gets 51 of 51 products right; word overlap gets 42. Before any

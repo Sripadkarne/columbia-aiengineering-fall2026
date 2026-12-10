@@ -48,7 +48,7 @@ Total: about 3 minutes of talking. Do not rush; 4 minutes is fine.
 - Say **food cost** and **food margin**. Never say "profit": we do not count labor or overhead.
 - The restaurant in the demo is **synthetic**: we generated it, with the romaine price jump planted on purpose. Say so if asked.
 - In the demo the invoices are **already read**. Reading a new photo live needs an API key and a network; do not attempt it in the recording.
-- Real-data numbers, if you mention them: the model read **85% of 406 lines** correctly on **27 real Sysco invoices** from one kitchen. On the synthetic restaurant the model matched **51 of 51** products.
+- Real-data numbers, if you mention them: the model read **87% of 406 lines** correctly on **27 real Sysco invoices** from one kitchen. On the synthetic restaurant the model matched **51 of 51** products.
 - **Steak Frites Happy Hour** sits at about 90% food cost at the top of the table in every week. It is a deliberate loss leader in the sample menu; do not present it as the finding.
 - Menu prices in the sample restaurant are low (the Caesar is $8) because they were set from week-1 costs. Do not comment on them.
 
