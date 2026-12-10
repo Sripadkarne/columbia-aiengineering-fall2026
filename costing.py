@@ -110,11 +110,13 @@ def confirmation_queue(lines: list[InvoiceLine], matches: dict[str, dict],
     return sorted(queue, key=lambda q: -q["priority"])
 
 
-def run(lines: list[InvoiceLine], confirmations: Optional[dict] = None):
-    """Whole pipeline after extraction. Returns (matches, costs, dishes, queue)."""
+def run(lines: list[InvoiceLine], confirmations: Optional[dict] = None, model_matches: Optional[dict] = None):
+    """Whole pipeline after extraction. Returns (matches, costs, dishes, queue).
+
+    model_matches=None uses the cached model answers; pass {} to force word overlap."""
     ingredients, recipes, sales = load_ingredients(), load_recipes(), load_sales()
     confirmations = load_confirmations() if confirmations is None else confirmations
-    matches = match_lines(lines, ingredients, confirmations)
+    matches = match_lines(lines, ingredients, confirmations, model_matches)
     costs = build_costs(lines, ingredients, matches)
     dishes = cost_menu(recipes, costs)
     queue = confirmation_queue(lines, matches, recipes, costs, sales)
