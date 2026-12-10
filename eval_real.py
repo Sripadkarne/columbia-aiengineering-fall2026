@@ -2,6 +2,7 @@
 
     python eval_real.py              # key integrity + pack parsing; extraction scored from cached outputs if present
     python eval_real.py --extract    # also call the model on every invoice (needs GEMINI_API_KEY) and cache the outputs
+    python eval_real.py --extract --redo 138534759    # throw away one invoice's cached output and extract it again
 
 Extraction outputs are cached in data/real/brookshire/extracted/<invoice_id>.json so results can be
 re-scored without another model call.
@@ -163,6 +164,10 @@ def main() -> None:
     invoices = load_gold()
     check_key(invoices)
     check_packs(invoices)
+    if "--redo" in sys.argv:
+        for invoice_id in sys.argv[sys.argv.index("--redo") + 1:]:
+            if not invoice_id.startswith("--"):
+                (CACHE / f"{invoice_id}.json").unlink(missing_ok=True)
     if "--extract" in sys.argv:
         run_extraction(invoices)
     score_extraction(invoices)
