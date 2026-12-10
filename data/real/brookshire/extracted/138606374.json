@@ -1,0 +1,17 @@
+[
+ {
+  "invoice_id": "138606374",
+  "vendor": "SYSCO",
+  "invoice_date": "2018-08-02",
+  "line_no": 1,
+  "item_code": "4521621",
+  "raw_description": "BBRLCLS PICKLE SLI DILL HAM SC 1 12722890185",
+  "pack_raw": "CS",
+  "qty": 1.0,
+  "price_uom": "CS",
+  "unit_price": 33.47,
+  "catch_weight_lb": null,
+  "extended_price": 33.47,
+  "is_credit": false
+ }
+]

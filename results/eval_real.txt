@@ -3,13 +3,13 @@ Answer key: 27 invoices, 409 lines, $20,273.58; 27/27 sum to the printed invoice
   messy cases present: 3 out-of-stock lines (no charge), 112 split-case lines, 2 invoices paid short by the city
 Pack parsing: 382/409 lines (104/129 distinct pack strings) parsed
   not parsed: '1/5X6' x2, '1/5x6' x2, '2.SGAL' x1, '8/125cTr' x1, '1000/cr' x1, '24/4 HR' x1, '500/9 GM' x1, '40/4 02%' x1, '2/11418' x1, '4/2.5 EB' x1, '1/18IN' x1, '10/4X5IN' x1
-Extraction on 18/27 real invoices (9 not extracted yet, not counted):
-  lines found by item code       228/253 (90.1%)
-  qty correct                    228/253 (90.1%)
-  unit_price correct             226/253 (89.3%)
-  extended_price correct         228/253 (90.1%)
-  lines fully correct            226/253 (89.3%)
-    on ocr_checked_against_printed_totals  99/115
-    on hand_transcribed                    127/138
-  charged lines not on the invoice  17
-  invoices whose lines sum to the printed total  17/18
+Extraction on 27/27 real invoices:
+  lines found by item code       348/406 (85.7%)
+  qty correct                    348/406 (85.7%)
+  unit_price correct             346/406 (85.2%)
+  extended_price correct         348/406 (85.7%)
+  lines fully correct            346/406 (85.2%)
+    on ocr_checked_against_printed_totals  166/192
+    on hand_transcribed                    180/214
+  charged lines not on the invoice  50
+  invoices whose lines sum to the printed total  26/27
