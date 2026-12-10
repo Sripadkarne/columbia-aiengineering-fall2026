@@ -4,12 +4,12 @@ Answer key: 27 invoices, 409 lines, $20,273.58; 27/27 sum to the printed invoice
 Pack parsing: 382/409 lines (104/129 distinct pack strings) parsed
   not parsed: '1/5X6' x2, '1/5x6' x2, '2.SGAL' x1, '8/125cTr' x1, '1000/cr' x1, '24/4 HR' x1, '500/9 GM' x1, '40/4 02%' x1, '2/11418' x1, '4/2.5 EB' x1, '1/18IN' x1, '10/4X5IN' x1
 Extraction on 27/27 real invoices:
-  lines found by item code       348/406 (85.7%)
-  qty correct                    348/406 (85.7%)
-  unit_price correct             346/406 (85.2%)
-  extended_price correct         348/406 (85.7%)
-  lines fully correct            346/406 (85.2%)
+  lines found by item code       355/406 (87.4%)
+  qty correct                    355/406 (87.4%)
+  unit_price correct             353/406 (86.9%)
+  extended_price correct         355/406 (87.4%)
+  lines fully correct            353/406 (86.9%)
     on ocr_checked_against_printed_totals  166/192
-    on hand_transcribed                    180/214
-  charged lines not on the invoice  50
-  invoices whose lines sum to the printed total  26/27
+    on hand_transcribed                    187/214
+  charged lines not on the invoice  51
+  invoices whose lines sum to the printed total  27/27
