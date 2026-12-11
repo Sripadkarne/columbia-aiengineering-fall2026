@@ -51,6 +51,9 @@ Headline numbers:
   chef confirmation, dish food cost is within $0.25 for 100% of dishes with the model and 40% with word overlap. We
   wrote these product descriptions, so this is a best case for the model.
 - **Synthetic restaurant, extraction.** 87 and 88 of 88 lines fully correct on two runs over the 8 rendered invoices.
+- **Business value.** `business_value()` in `costing.py` reports the food dollars spent above target on flagged dishes at
+  current sales. On the synthetic restaurant that is $698 a week, about $36k a year or 2.6 points of $1.4M revenue: an
+  upper bound on what repricing the flagged dishes would recover, on data where the price jumps were planted.
 - **Confirmation ranking** (measured with word overlap, where there are wrong matches to rank): ranking the queue by
   dollar impact times match uncertainty needs 21 confirmations to remove 80% of the error; arrival order and dollar
   impact alone both need 42.

@@ -87,6 +87,7 @@ class DishCost(BaseModel):
     food_cost_pct: float                      # food_cost / menu_price
     negative_margin: bool                     # food_cost > menu_price
     below_target: bool                        # food_cost_pct > target_food_cost_pct
+    target_food_cost_pct: float = 0.30        # the owner's target for this dish
     unconfirmed_ingredients: list[str] = []   # cost depends on these unconfirmed matches
     missing_ingredients: list[str] = []       # no price found; food_cost is understated
 
@@ -113,6 +114,7 @@ def cost_dish(recipe: Recipe, costs: dict[str, IngredientCost]) -> DishCost:
         food_cost_pct=round(pct, 4),
         negative_margin=total > recipe.menu_price,
         below_target=pct > recipe.target_food_cost_pct,
+        target_food_cost_pct=recipe.target_food_cost_pct,
         unconfirmed_ingredients=unconfirmed,
         missing_ingredients=missing,
     )

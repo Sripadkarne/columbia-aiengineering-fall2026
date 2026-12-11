@@ -14,7 +14,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from costing import DATA, load_ingredients, load_recipes, load_sales, run
+from costing import business_value, DATA, load_ingredients, load_recipes, load_sales, run
 from extract import extract_invoice, has_api_key, load_sample_lines
 from match import item_key, load_model_matches
 from schemas import IngredientCost, InvoiceLine, cost_dish
@@ -124,7 +124,10 @@ def main() -> None:
     lines, gold, sales = load_sample_lines(), gold_dishes(), load_sales()
     cached = load_model_matches()
     print(f"Data: {len(lines)} lines from {len({l.invoice_id for l in lines})} SYNTHETIC sample invoices, {len(gold)} dishes")
-    print(f"Extraction: {extraction_accuracy()}\n")
+    print(f"Extraction: {extraction_accuracy()}")
+    v = business_value(list(gold.values()), sales)
+    print(f"Business value (answer-key costs): {v['flagged_dishes']} dishes over target cost ${v['weekly_above_target']:,.0f} a week above target,"
+          f" about ${v['annual_above_target']:,.0f} a year, {v['points_of_revenue']:.1f} points of ${v['weekly_revenue'] * 52:,.0f} yearly revenue\n")
     if cached:
         report(lines, gold, sales, cached, "Model matcher (cached answers)")
     report(lines, gold, sales, {}, "Word-overlap matcher")

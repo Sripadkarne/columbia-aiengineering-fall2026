@@ -64,6 +64,27 @@ def cost_menu(recipes: list[Recipe], costs: dict[str, IngredientCost]) -> list[D
     return [cost_dish(r, costs) for r in recipes]
 
 
+def business_value(dishes: list[DishCost], sales: dict[str, float]) -> dict:
+    """The business KPI: food dollars spent above target on flagged dishes, at this week's sales.
+
+    For each dish over its target, (food cost - target % x menu price) x units sold. It is what the
+    owner could recover by repricing or re-portioning the flagged dishes back to target, so it is an
+    upper bound: it assumes every flagged dish is fixed and that sales do not change.
+    """
+    revenue = sum(d.menu_price * sales.get(d.dish_id, 0) for d in dishes)
+    food = sum(d.food_cost * sales.get(d.dish_id, 0) for d in dishes)
+    above = sum((d.food_cost - d.target_food_cost_pct * d.menu_price) * sales.get(d.dish_id, 0)
+                for d in dishes if d.below_target)
+    return {
+        "weekly_revenue": round(revenue, 2),
+        "food_cost_pct": round(food / revenue, 4) if revenue else 0.0,
+        "flagged_dishes": sum(d.below_target for d in dishes),
+        "weekly_above_target": round(above, 2),
+        "annual_above_target": round(above * 52, 2),
+        "points_of_revenue": round(100 * above / revenue, 2) if revenue else 0.0,
+    }
+
+
 def confirmation_queue(lines: list[InvoiceLine], matches: dict[str, dict],
                        recipes: list[Recipe], costs: dict[str, IngredientCost],
                        sales: dict[str, float]) -> list[dict]:

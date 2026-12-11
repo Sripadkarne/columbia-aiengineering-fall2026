@@ -84,3 +84,16 @@ def test_nested_pack():
 @pytest.mark.xfail(reason="size ranges not parsed yet", strict=True)
 def test_size_range():
     assert parse_pack("40/6-8 OZ").total("g") == pytest.approx(40 * 7 * G_PER_OZ)
+
+
+def test_business_value_counts_only_dollars_above_target():
+    from costing import business_value
+    from schemas import DishCost
+    ok = DishCost(dish_id="a", menu_price=10, food_cost=2.5, food_margin=7.5, food_cost_pct=0.25,
+                  negative_margin=False, below_target=False)
+    over = DishCost(dish_id="b", menu_price=10, food_cost=4.0, food_margin=6.0, food_cost_pct=0.40,
+                    negative_margin=False, below_target=True)
+    v = business_value([ok, over], {"a": 100, "b": 50})
+    assert v["weekly_above_target"] == 50.0          # (4.00 - 3.00) x 50
+    assert v["annual_above_target"] == 2600.0
+    assert v["flagged_dishes"] == 1

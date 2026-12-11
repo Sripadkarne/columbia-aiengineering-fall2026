@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-from costing import load_ingredients, run
+from costing import business_value, load_sales, load_ingredients, run
 from extract import MODEL, extract_invoice, has_api_key, load_sample_lines
 from match import CONFIRMATIONS, load_confirmations, model_match, save_confirmation
 
@@ -69,10 +69,16 @@ tab_dishes, tab_confirm, tab_lines = st.tabs(
 with tab_dishes:
     neg = [d for d in dishes if d.negative_margin]
     low = [d for d in dishes if d.below_target and not d.negative_margin]
-    c1, c2, c3 = st.columns(3)
+    value = business_value(dishes, load_sales())
+    c1, c2, c3, c4 = st.columns(4)
     c1.metric("Negative food margin", len(neg))
     c2.metric("Below target food margin", len(low))
-    c3.metric("Provisional (unconfirmed prices)", sum(bool(d.unconfirmed_ingredients) for d in dishes))
+    c3.metric("Above target, per week", f"${value['weekly_above_target']:,.0f}",
+              help="Food dollars spent above target on the flagged dishes at this week's sales: what repricing "
+                   "or re-portioning them back to target would recover. An upper bound.")
+    c4.metric("Provisional (unconfirmed prices)", sum(bool(d.unconfirmed_ingredients) for d in dishes))
+    st.caption(f"About ${value['annual_above_target']:,.0f} a year, or {value['points_of_revenue']:.1f} points of "
+               f"${value['weekly_revenue'] * 52:,.0f} yearly revenue, if nothing changes.")
 
     def flag(d):
         if d.negative_margin:
