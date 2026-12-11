@@ -1,5 +1,7 @@
 # Per Plate
 
+[Watch the Per Plate demo](demo/per_plate_demo.mp4)
+
 Team: Back of House · Columbia IEOR E4577, Fall 2026 · [Proposal](PROPOSAL.md)
 
 Per Plate tells an independent restaurant which dishes have slipped below their target food margin. A model reads supplier invoices into line items; plain code converts pack sizes and units and computes every food cost and food margin.
